@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的作品集</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#top" class="nav-logo">
+        <span class="logo-text">你的名字</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#gallery" class="nav-link">作品</a></li>
+        <li><a href="#about" class="nav-link">关于</a></li>
+        <li><a href="#contact" class="nav-link">联系</a></li>
+        <li><a href="#" class="nav-link nav-manage" id="openManage">管理</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="top" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">视觉艺术作品集</h1>
+      <p class="hero-subtitle">用图像讲述故事，用色彩表达情感</p>
+      <a href="#gallery" class="hero-cta">浏览作品</a>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">精选作品</h2>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="shop-home">店铺首页</button>
+          <button class="filter-btn" data-filter="detail-page">详情页</button>
+          <button class="filter-btn" data-filter="poster">海报</button>
+          <button class="filter-btn" data-filter="main-image">主图</button>
+          <button class="filter-btn" data-filter="product-retouch">产品精修</button>
+        </div>
+      </div>
+      <div class="masonry-grid" id="masonryGrid"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-image-wrapper">
+          <img src="images/portrait-placeholder.jpg" alt="头像" class="about-image">
+        </div>
+        <div class="about-content">
+          <h2 class="section-title">关于我</h2>
+          <p class="about-text">这里填写你的个人简介。描述你的艺术风格、创作理念、学习经历或获奖情况。</p>
+          <p class="about-text">例如："我是一名视觉艺术家，擅长数字绘画与插画创作。"</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number">5+</span>
+              <span class="stat-label">年经验</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">件作品</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">10+</span>
+              <span class="stat-label">展览经历</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">联系我</h2>
+      <p class="contact-intro">欢迎邮件、合作邀约与展览咨询。</p>
+      <div class="contact-links">
+        <a href="mailto:your.email@example.com" class="contact-card">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+          <span class="contact-label">邮箱</span>
+          <span class="contact-value">your.email@example.com</span>
+        </a>
+        <a href="#" class="contact-card" target="_blank" rel="noopener noreferrer">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@你的账号</span>
+        </a>
+        <a href="#" class="contact-card" target="_blank" rel="noopener noreferrer">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12l3 3 5-5"/></svg>
+          <span class="contact-label">Behance</span>
+          <span class="contact-value">behance.net/你的主页</span>
+        </a>
+        <a href="#" class="contact-card" target="_blank" rel="noopener noreferrer">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 0 1-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8Z"/></svg>
+          <span class="contact-label">微信</span>
+          <span class="contact-value">WeChat ID</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> 你的名字. All rights reserved.</p>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+    <div class="lightbox-content">
+      <img class="lightbox-image" id="lightboxImage" src="" alt="">
+      <div class="lightbox-info">
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+      </div>
+    </div>
+    <button class="lightbox-next" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <!-- ========== MANAGE PANEL ========== -->
+  <div class="manage-panel" id="managePanel" hidden>
+    <div class="manage-backdrop" id="manageBackdrop"></div>
+    <div class="manage-dialog">
+      <div class="manage-header">
+        <h2>作品管理</h2>
+        <button class="manage-close" id="manageClose">&times;</button>
+      </div>
+      <div class="manage-tabs">
+        <button class="manage-tab active" data-tab="works">作品管理</button>
+        <button class="manage-tab" data-tab="settings">网站设置</button>
+        <button class="manage-tab" data-tab="import-export">导入导出</button>
+      </div>
+      <div class="manage-content manage-tab-content active" id="tab-works">
+        <div class="manage-toolbar">
+          <button class="manage-add-btn" id="addWorkBtn">＋ 添加作品</button>
+        </div>
+        <div class="works-list" id="worksList"></div>
+      </div>
+      <div class="manage-content manage-tab-content" id="tab-settings">
+        <div class="settings-group">
+          <label class="setting-label"><span>网站标题</span><input type="text" id="settingSiteTitle" placeholder="我的作品集"></label>
+          <label class="setting-label"><span>Logo 文字</span><input type="text" id="settingLogoText" placeholder="你的名字"></label>
+          <label class="setting-label"><span>Hero 标题</span><input type="text" id="settingHeroTitle" placeholder="视觉艺术作品集"></label>
+          <label class="setting-label"><span>Hero 副标题</span><input type="text" id="settingHeroSubtitle" placeholder="用图像讲述故事，用色彩表达情感"></label>
+          <label class="setting-label"><span>关于我 - 简介段落 1</span><textarea id="settingAbout1" rows="3"></textarea></label>
+          <label class="setting-label"><span>关于我 - 简介段落 2</span><textarea id="settingAbout2" rows="3"></textarea></label>
+          <label class="setting-label"><span>邮箱地址</span><input type="text" id="settingEmail" placeholder="your@email.com"></label>
+          <label class="setting-label"><span>Instagram 账号</span><input type="text" id="settingInstagram" placeholder="@你的账号"></label>
+          <label class="setting-label"><span>Behance 主页</span><input type="text" id="settingBehance" placeholder="behance.net/你的主页"></label>
+          <label class="setting-label"><span>微信号</span><input type="text" id="settingWechat" placeholder="WeChat ID"></label>
+        </div>
+        <div class="settings-save-bar">
+          <button type="button" class="btn-cancel-settings" id="cancelSettingsBtn">取消</button>
+          <button type="button" class="btn-save-settings" id="saveSettingsBtn">保存设置</button>
+        </div>
+      </div>
+      <div class="manage-content manage-tab-content" id="tab-import-export">
+        <div class="import-export-area">
+          <div class="ie-section">
+            <h3>导出数据</h3>
+            <p class="ie-hint">将所有作品信息和网站设置导出为一个 JSON 文件。</p>
+            <button class="manage-export-btn" id="exportBtn">📦 导出配置文件</button>
+          </div>
+          <div class="ie-divider"></div>
+          <div class="ie-section">
+            <h3>导入数据</h3>
+            <p class="ie-hint">从之前导出的 JSON 文件中恢复所有数据。</p>
+            <label class="manage-import-label">📂 选择 JSON 文件<input type="file" id="importFileInput" accept=".json" hidden></label>
+          </div>
+          <div class="ie-divider"></div>
+          <div class="ie-section">
+            <h3>重置数据</h3>
+            <p class="ie-hint">清除所有本地存储的数据，恢复为默认状态。</p>
+            <button class="manage-reset-btn" id="resetBtn">⚠️ 重置所有数据</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== EDIT WORK MODAL ========== -->
+  <div class="edit-modal" id="editModal" hidden>
+    <div class="edit-backdrop" id="editBackdrop"></div>
+    <div class="edit-dialog">
+      <div class="edit-header">
+        <h2 id="editModalTitle">编辑作品</h2>
+        <button class="edit-close" id="editClose">&times;</button>
+      </div>
+      <form id="editForm" class="edit-form">
+        <div class="form-group">
+          <label>作品图片</label>
+          <div class="image-upload-area" id="imageUploadArea">
+            <div class="image-preview" id="imagePreview"></div>
+            <div class="upload-placeholder" id="uploadPlaceholder">
+              <span class="upload-icon">📷</span>
+              <span class="upload-text">点击或拖拽上传图片</span>
+              <span class="upload-hint">支持 PNG、JPG、WebP 格式</span>
+            </div>
+            <input type="file" id="imageFileInput" accept="image/*" hidden>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>作品名称</label>
+          <input type="text" id="editTitle" placeholder="输入作品名称" required>
+        </div>
+        <div class="form-group">
+          <label>分类</label>
+          <select id="editCategory">
+            <option value="shop-home">店铺首页</option>
+            <option value="detail-page">详情页</option>
+            <option value="poster">海报</option>
+            <option value="main-image">主图</option>
+            <option value="product-retouch">产品精修</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>描述</label>
+          <textarea id="editDesc" rows="3" placeholder="作品描述（可选）"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-cancel" id="editCancel">取消</button>
+          <button type="submit" class="btn-save" id="editSave">保存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
